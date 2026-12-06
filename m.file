@@ -1,0 +1,53 @@
+# Automation of the Pharmacy Department in a Medical Center (PIS Pre-Implementation — RFP Track)
+
+**Project Team:** Group 4 — Led by **Dr. Yasser Elshrief**  
+**Supervisor:** Eng. Lamiaa  
+**Facility:** 5th Settlement Medical Center, New Cairo (Est. 2005 — serving >10,000 outpatients annually across 8 specialized clinics)  
+**Framework:** PMBOK Predictive Phase-Based Approach & HL7 Functional Standards  
+
+---
+
+## 1. Project Overview & Problem Statement
+The pharmacy department currently relies entirely on manual, paper-based processes for prescription dispensing, inventory tracking, and daily reporting. Needs assessments and surveys revealed critical bottlenecks:
+* **92.9%** of pharmacists face difficulties tracking inventory and stockouts.
+* **80%** spend **more than 3 hours daily** on manual paper documentation and counting.
+* **57%** reported illegible physician handwriting as the primary cause of dispensing errors.
+* **60%** of patients wait **more than 10 minutes** to receive medications, and **50%** are dissatisfied with current service speed.
+
+**Project Goal:** Complete the pre-implementation planning phase and produce a comprehensive Request for Proposal (RFP) and Implementation Plan to transition the pharmacy to an integrated Pharmacy Information System (PIS).
+
+---
+
+## 2. Scope Boundaries
+* **In Scope:** Current state evaluation & gap analysis, workflow redesign (As-Is to To-Be), functional/non-functional system specifications aligned with HL7, comprehensive RFP development, and pre-implementation plans (schedule, cost, risk, stakeholder, change, training, and quality).
+* **Out of Scope:** Physical software installation, hardware procurement, historical data migration, live system integration (EMR/LIS), and conducting actual staff training sessions.
+
+---
+
+## 3. Schedule & Cost Baselines
+* **Planning Timeline:** 124 Days / 4 Months (`08/01/2026` – `12/06/2026`) across 6 WBS phases with **SPI = 1.0**.
+* **Estimated Implementation Budget:** **275,900 EGP**
+
+| Cost Category | Amount (EGP) |
+| :--- | :---: |
+| Automated Prescription Processing System | 100,000 |
+| Inventory Management Software | 50,000 |
+| Computer Hardware | 50,000 |
+| System Integration & Testing | 25,000 |
+| Cloud Server Hosting | 20,000 |
+| Training Costs | 15,000 |
+| Contingency Reserve | 10,000 |
+| Network Infrastructure (Cables/Routers/Switches) | 5,000 |
+| Barcode Scanners (2–3 units) | 900 |
+| **Total Estimated Budget** | **275,900** |
+
+---
+
+## 4. Repository Structure
+* `01_Project_Charter_and_Management_Plan/` — Charter, WBS, Schedule (Gantt/Network), and Cost Plan.
+* `02_Current_State_and_Gap_Analysis/` — Practice profile, pharmacist/patient survey results, and Ishikawa RCA.
+* `03_Workflow_Analysis_and_Redesign/` — Context diagrams (DFD Levels 0 & 1) and As-Is / To-Be workflows.
+* `04_RFP_and_System_Requirements/` — Main RFP document, HL7 functional alignment, and practice scenarios (`PHARM-01` to `PHARM-06`).
+* `05_Implementation_and_Support_Plans/` — Risk Register (`IT.PH 1–20`), Quality Plan, Stakeholder Matrix, Kotter Change Plan, and 17-day Training Plan.
+* `06_Presentation_and_Defense/` — Final 15-slide defense presentation (`PPTX` / `PDF`).
+الخطوة 2: تنظيم ملفاتك على جهازك قبل رفعها
